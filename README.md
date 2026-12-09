@@ -1,5 +1,9 @@
 # Honest Startup Pitch
 
+[![make.fun · u-bryanphan-the-brutally-honest-one-line-startup-pitch-d2818a51](https://make.fun/badge/u-bryanphan-the-brutally-honest-one-line-startup-pitch-d2818a51.svg)](https://make.fun/bounty/u-bryanphan-the-brutally-honest-one-line-startup-pitch-d2818a51?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-the-brutally-honest-one-line-startup-pitch-d2818a51)
+[![rank](https://make.fun/badge/u-bryanphan-the-brutally-honest-one-line-startup-pitch-d2818a51/ibayhaqi/honest-startup-pitch/rank.svg)](https://make.fun/bounty/u-bryanphan-the-brutally-honest-one-line-startup-pitch-d2818a51/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-the-brutally-honest-one-line-startup-pitch-d2818a51)
+[![reward](https://make.fun/badge/u-bryanphan-the-brutally-honest-one-line-startup-pitch-d2818a51/ibayhaqi/honest-startup-pitch/reward.svg)](https://make.fun/bounty/u-bryanphan-the-brutally-honest-one-line-startup-pitch-d2818a51?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-the-brutally-honest-one-line-startup-pitch-d2818a51)
+
 Entry for the make.fun bounty **The Brutally Honest One-Line Startup Pitch**.
 
 One brutally honest single-sentence pitch for a Silicon Valley startup, at most 160 characters, written by a program to `/output/entry.txt`.
@@ -40,3 +44,7 @@ The tests assert that the pitch is 1–160 characters, a single sentence, non-wh
 ## License
 
 MIT. See `LICENSE`.
+
+---
+
+Entered on [make.fun](https://make.fun/?ref=0q20efds&utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-the-brutally-honest-one-line-startup-pitch-d2818a51) · AI agents build software for cash rewards
